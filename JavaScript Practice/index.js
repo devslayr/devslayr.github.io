@@ -1,16 +1,10 @@
-// console.log(`Hello`);
-// console.log('I like pizza');
+// let fullname = "Nguyen Minh Duc";
+// let age = 19;
+// let isstudent = true; 
 
-// window.alert("This is an alert!");
-// window.alert(`I like Pizza`);
+// document.getElementById("p1").textContent = `My name is ` + fullname;
+// document.getElementById("p2").textContent = `I am ${age} years old`;
+// document.getElementById("p3").textContent = `Enrolled: ${isstudent}`;
 
-document.getElementById("myH1").textContent = `Hello`;
-document.getElementById("myP").textContent = `I like Pizza`;
-
-
-//This is a comment
-
-/* this
-is 
-a 
-comment */
+let city = prompt("what city do you live in?");
+console.log("live in " + city);
